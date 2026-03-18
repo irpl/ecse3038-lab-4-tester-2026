@@ -1,0 +1,20 @@
+# PlatformIO
+.pio
+
+# VSCode
+.vscode
+
+# Compiled files
+*.o
+*.obj
+*.elf
+*.bin
+*.hex
+*.map
+
+# OS files
+.DS_Store
+Thumbs.db
+
+__pycache__
+venv
